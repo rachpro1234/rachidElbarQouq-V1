@@ -785,6 +785,12 @@ let footer = {
     footerReservedRights.textContent = footer.en.reservedRights;
   }
 
+  const languageOptions = [ 'en', 'de', 'fr' ];
+  const languageOptionsBtn = document.getElementById("language-switcher-options");
+
+  let languageSwitch = document.createElement("button");
+  languageSwitch.setAttribute("class", "language-options");
+  languageSwitch.appendChild(languageOptionsBtn);
 
 
 /*==================== PORTFOLIO SWIPER  ====================*/
@@ -805,6 +811,8 @@ let swiper = new Swiper(".portfolio__container", {
 
   keyboard: true,
 });
+
+
 
 /*==================== SCROLL SECTIONS ACTIVE LINK ====================*/
 
