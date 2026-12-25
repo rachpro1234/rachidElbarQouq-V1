@@ -185,29 +185,17 @@
         </div>
 
         <!-- LANGUAGE CHANGE -->
-         <div class="language-switch-wrapper">
-         <i class="ph ph-globe language-switch-icon"></i>
-          <select class="language-switcher" id="languageSwitcher" onchange="changeLanguage(this.value)">
-             <option value="en">en</option>
-             <option value="de">de</option>
-             <option value="it">it</option>
-          </select>
-         </div>
-
-         <div class="language-switcher-wrapper">
-          <button class="language-select">
+         <div class="language-switch-wrapper" id="languageWrapper">
+          <button type="button" class="toggle-button" aria-expanded="false">
             <i class="ph ph-globe language-switch-icon"></i>
-            <span className="lang-txt"></span>
-          </button>  
-          <div
-                    className="language-options"
-                    id="language-switcher-options"
-                    role="group"
-                    aria-label={t("choose_language")}
-                >
-                  
-                </div>
-        </div>
+            <span class="lang-txt"></span>
+          </button>
+           <div class="language-switcher" id="languageSwitcher">
+             <button type="button" data-lang="en">en</button>
+             <button type="button" data-lang="de">de</button>
+             <button type="button" data-lang="it">it</button>
+          </div>
+         </div>
 
         <!-- btn -->
         <div class="nav__btns">

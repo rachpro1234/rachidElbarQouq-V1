@@ -120,10 +120,15 @@ if (document.readyState === "complete") {
 // the hash value of the page
 function changeLanguage(lang) {
   location.hash = lang;
+  // location.hash.slice(1);
   location.reload();
 }
 
+const languageWrapper = document.getElementById("languageWrapper");
 let languageSwitcher = document.getElementById("languageSwitcher");
+let lngToggle = document.querySelector(".toggle-button");
+const lngOptions = document.querySelectorAll("#languageSwitcher button");
+const lngLabel = document.querySelector(".lang-txt");
 
 
 // language variables
@@ -785,12 +790,41 @@ let footer = {
     footerReservedRights.textContent = footer.en.reservedRights;
   }
 
-  const languageOptions = [ 'en', 'de', 'fr' ];
-  const languageOptionsBtn = document.getElementById("language-switcher-options");
 
-  let languageSwitch = document.createElement("button");
-  languageSwitch.setAttribute("class", "language-options");
-  languageSwitch.appendChild(languageOptionsBtn);
+  function setOpen(open) {
+    languageSwitcher.classList.toggle("open", open);
+    lngToggle.setAttribute("aria-expanded", open);
+  }
+  
+  lngToggle.addEventListener("click", () => {
+    const isOpen = languageSwitcher.classList.contains("open");
+     setOpen(!isOpen);
+  });
+
+  const supportedLng = ["en", "de", "it"];
+  const hashLanguage = location.hash.slice(1);
+  const currentLanguage = supportedLng.includes(hashLanguage) ? hashLanguage : "en";
+
+
+  lngLabel.textContent = currentLanguage;
+
+
+  lngOptions.forEach((lngOption) => {
+    const lng = lngOption.dataset.lang;
+
+    lngOption.setAttribute("aria-pressed", lng === currentLanguage);
+    lngOption.addEventListener("click", () => {
+      changeLanguage(lng);
+      setOpen(false);
+    })
+  })
+
+  document.addEventListener("pointerdown", (e) => {
+    if(!languageWrapper.contains(e.target)) {
+      setOpen(false);
+    }
+  })
+
 
 
 /*==================== PORTFOLIO SWIPER  ====================*/

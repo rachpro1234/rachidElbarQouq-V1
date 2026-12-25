@@ -478,8 +478,15 @@ text-emphasis-color: transparent;
   gap: 4px;
       border: 1px solid #eeee;
     border-radius: 10px;
-    padding: 0 5px;
+  padding: 0.625rem 0.75rem;
     cursor: pointer;
+    position: relative;
+}
+
+.language-switch-wrapper .toggle-button {
+  background-color: transparent;
+  border: 0;
+  color: #fff;
 }
 
 .language-switch-icon {
@@ -488,29 +495,46 @@ text-emphasis-color: transparent;
 }
 
 .language-switcher {
+    position: absolute;
+  top: calc(100% + 0.35rem);
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  min-width: 100%;
+  padding: 0.25rem;
+  border-radius: 10px;
+  background-color: var(--navbar-background);
+  box-shadow: 0 0.313rem 1rem var(--box-shadw);
+
   background-color: transparent;
   border: none;
   outline: none;
   color: var(--title-color);
-  padding: 10px 7px;
+  /* padding: 10px 7px; */
   cursor: pointer;
   background-repeat: no-repeat;
   background-position: right 8px center;
   background-size: 9px;
+  max-height: 0px;
+  overflow: hidden;
+  visibility: hidden;
+  transition: max-height 0.3s ease, visibility 0.3s;
 }
+
+.language-switcher button[aria-pressed="true"] {
+  font-weight: bold;
+}
+
+.language-switcher.open {
+  max-height: 400px;
+  overflow: visible;
+  visibility: visible;
+}
+
 
 .language-switcher:hover {
   border-color: #777;
-}
-
-.language-switcher .option {
-  background-color: var(--body-color);
-}
-
-.language-switch-wrapper:focus {
-  border-color: #999;
-  box-shadow: 0 0 1px 2px var(--first-color);
-  outline: none;
 }
 
 
