@@ -796,7 +796,7 @@ let footer = {
     lngToggle.setAttribute("aria-expanded", open);
   }
   
-  lngToggle.addEventListener("click", () => {
+  languageWrapper.addEventListener("click", () => {
     const isOpen = languageSwitcher.classList.contains("open");
      setOpen(!isOpen);
   });
@@ -807,7 +807,7 @@ let footer = {
 
 
   lngLabel.textContent = currentLanguage;
-
+  lngLabel.style.textTransform = "uppercase";
 
   lngOptions.forEach((lngOption) => {
     const lng = lngOption.dataset.lang;
