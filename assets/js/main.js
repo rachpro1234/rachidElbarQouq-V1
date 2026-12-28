@@ -927,7 +927,7 @@ allSections.forEach(section => io.observe(section));
 
 const themeButton = document.getElementById("theme-button");
 const darkTheme = "dark-theme";
-const iconTheme = "uil-sun";
+const iconTheme = "ph-sun-dim";
 
 // Set dark theme as default
 document.body.classList.add(darkTheme);
@@ -943,7 +943,7 @@ const getCurrentTheme = () => {
 };
 
 const getCurrentIcon = () => {
-  themeButton.classList.contains(iconTheme) ? "uil-moon" : "uil-sun";
+  themeButton.classList.contains(iconTheme) ? "ph-moon-stars" : iconTheme;
 };
 
 

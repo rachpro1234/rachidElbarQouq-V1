@@ -3,16 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!--==================== UNIICONS ====================-->
-
-    <link
-      rel="stylesheet"
-      href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
-    />
     <!--==================== SWIPER CSS ====================-->
     <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css" />
 
+      <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
+    />
     <!--==================== CSS ====================-->
     <link rel="stylesheet" href="./assets/css/styles.css" />
 
@@ -50,14 +47,31 @@
       rel="stylesheet"
       type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+      onload="this.media='all'"
+      media="print"
     />
-    <link
+    <!-- <link
       rel="stylesheet"
       type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
-    />
+      onload="this.media='all'"
+      media="print"
+    /> -->
+
+    <noscript>
+         <link
+          rel="stylesheet"
+          type="text/css"
+          href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+        />
+        <!-- <link
+          rel="stylesheet"
+          type="text/css"
+          href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+        /> -->
+    </noscript>
   </head>
-  <script type="module"> import 'https://cdn.jsdelivr.net/npm/@phosphor-icons/webcomponents@2.1.5/+esm' </script>
+  <!-- <script type="module"> import 'https://cdn.jsdelivr.net/npm/@phosphor-icons/webcomponents@2.1.5/+esm' </script> -->
   <body>
     <!--==================== HEADER ====================-->
     <header class="header" id="header">
@@ -108,49 +122,48 @@
           <ul class="nav__list grid">
             <li class="nav__item">
               <a href="#home" class="nav__link active-link">
-                <i class="uil uil-estate nav__icon"></i> 
+                <i class="ph ph-house nav__icon"></i>
                 <span id="homeNav"></span>
               </a>
             </li>
             <!-- Item -->
             <li class="nav__item">
               <a href="#about" class="nav__link">
-                <i class="uil uil-user nav__icon"></i>
+                <i class="ph ph-user nav__icon"></i>
                 <span id="aboutNav"></span>
               </a>
             </li>
             <!-- Item -->
             <li class="nav__item">
               <a href="#skills" class="nav__link">
-                <i class="uil uil-file-alt nav__icon"></i>
+                <i class="ph ph-file-dashed nav__icon"></i>
                 <span  id="skillsNav"></span>
               </a>
             </li>
             <!-- Item -->
             <li class="nav__item">
               <a href="#services" class="nav__link">
-                <i class="uil uil-briefcase-alt nav__icon"></i>
+                <i class="ph ph-briefcase nav__icon"></i>
                 <span id="serviceNav"></span>
               </a>
             </li>
             <!-- Item -->
             <li class="nav__item">
               <a href="#portfolio" class="nav__link">
-                <i class="uil uil-scenery nav__icon"></i>
+                 <i class="ph ph-panorama nav__icon"></i>
                 <span id="portfolioNav"></span>
               </a>
             </li>
             <!-- Item -->
             <li class="nav__item">
               <a href="#contact" class="nav__link">
-                <i class="uil uil-message nav__icon"></i>
+                 <i class="ph ph-paper-plane-right nav__icon"></i>
                 <span id="contactNav"></span>
               </a>
             </li>
           </ul>
-          <i 
-          class="uil uil-times nav__close" 
-          id="nav-close"
+          <i class="ph ph-x nav__close"
+           id="nav-close"
           aria-label="Close navigation"
           role="button"
           tabindex="0"
@@ -199,10 +212,9 @@
 
         <!-- btn -->
         <div class="nav__btns">
-          <!-- theme-button -->
-          <i class="uil uil-moon change-theme" id="theme-button"></i>
+          <i class="ph ph-moon-stars change-theme" id="theme-button"></i>
           <div class="nav__toggle" id="nav-toggle"  aria-expanded="false" aria-label="Open menu">
-            <i class="uil uil-apps"></i>
+            <i class="ph ph-squares-four"></i>
           </div>
         </div>
       </nav>
@@ -302,14 +314,14 @@
               <p class="home__description" id="profileDesc"></p>
               <a href="#contact" class="main-button button--flex" id="contactButton">
                 <span id="contactButtonText"></span>
-                <i class="uil uil-message button__icon"></i>
+                 <i class="ph ph-paper-plane-right button__icon"></i>
               </a>
             </div>
           </div>
           <!-- home-scroll -->
           <div class="home__scroll">
             <a href="#about" class="home__scroll-button">
-              <i class="uil uil-mouse-alt home__scroll-mouse"></i>
+              <i class="ph ph-mouse-scroll home__scroll-mouse"></i>
               <span class="home__scroll-name" id="scrollBtn"></span>
               <i class="ph ph-caret-double-down home__scroll-arrow"></i>
             </a>
@@ -357,7 +369,7 @@
                 download
               >
                 <span id="aboutcv"></span>
-                <i class="uil uil-download-alt button__icon"></i>
+                <i class="ph ph-download button__icon"></i>
               </a>
             </div>
           </div>
@@ -374,12 +386,13 @@
           <!-- ============= Skills 1 =============  -->
           <div class="skills__content skills__close">
             <div class="skills__header">
-              <i class="uil uil-brackets-curly skills__icon"></i>
+              <i class="ph ph-layout skills__icon"></i>
               <div>
                 <h1 class="skills__title" id="frontRole"></h1>
                 <span class="skills__subtitle" id="skillExperience1"></span>
               </div>
-              <i class="uil uil-angle-down skills__arrow"></i>
+              <!-- <i class="uil uil-angle-down skills__arrow"></i> -->
+              <i class="ph ph-caret-down skills__arrow"></i>
             </div>
             <div class="skills__list">
               <div class="skill-icons">
@@ -411,12 +424,13 @@
           <!-- ============= Skills 2 =============  -->
           <div class="skills__content skills__close">
             <div class="skills__header">
-              <i class="uil uil-palette skills__icon"></i>
+              <i class="ph ph-diamonds-four skills__icon"></i>
               <div>
                 <h2 class="skills__title" id="frameworks"></h2>
                 <span class="skills__subtitle" id="skillExperience2"></span>
               </div>
-              <i class="uil uil-angle-down skills__arrow"></i>
+              <!-- <i class="uil uil-angle-down skills__arrow"></i> -->
+              <i class="ph ph-caret-down skills__arrow"></i>
             </div>
 
             <div class="skills__list">
@@ -446,12 +460,12 @@
          <!-- backend skills  -->
           <div class="skills__content skills__close">
             <div class="skills__header">
-                <i class="uil uil-server skills__icon"></i>              
+                <i class="ph ph-hard-drives skills__icon"></i>            
               <div>
                 <h3 class="skills__title" id="backRole"></h3>
                 <span class="skills__subtitle" id="skillExperience3"></span>
               </div>
-              <i class="uil uil-angle-down skills__arrow"></i>
+              <i class="ph ph-caret-down skills__arrow"></i>
             </div>
 
             <div class="skills__list">

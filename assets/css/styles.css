@@ -678,9 +678,10 @@ text-emphasis-color: transparent;
 }
 
 .button--flex {
-  display: -webkit-inline-box;
+  display: flex;
   align-items: center;
   gap: 7px;
+  width: fit-content;
   font-size: 17px;
 }
 
