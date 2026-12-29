@@ -1359,7 +1359,7 @@ border-radius: 0.25rem;
   bottom: -20%;
   background-color: var(--first-color);
   opacity: 1;
-  padding: 0 0.3rem;
+  padding: 0.4rem 0.5rem;
   border-radius: 0.4rem;
   z-index: var(--z-tooltip);
   transition: opacity .4s ease-in-out;
@@ -1649,13 +1649,11 @@ border-radius: 0.25rem;
     border-radius: 1.5rem 1.5rem 0 0;
     z-index: 100;
 
-    /* Initial closed state */
     clip-path: circle(
       0% at calc(100% - 36px) 36px
     );
     visibility: hidden;
     pointer-events: none;
-    /* GSAP/CSS handle the animation */
     transition:
       clip-path 0.7s cubic-bezier(0.77, 0, 0.175, 1),
       visibility 0s linear 0.7s;
