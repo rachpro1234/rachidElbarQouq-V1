@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!--==================== SWIPER CSS ====================-->
-    <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css" media="print" onload="this.media='all'" />
     <!--==================== CSS ====================-->
     <link rel="stylesheet" href="./assets/css/styles.css" />
 
@@ -323,12 +323,11 @@
               src="./assets/img/background.jpg"
               alt=""
               class="about__img"
-              loading="lazy"
             />
           </div>
           <div class="about__data">
             <p class="about__description" id="aboutcontent"></p>
-            <div class="about__info">
+            <!-- <div class="about__info">
               <div>
                 <span class="about__info-title about-num">0</span>
                 <span class="about__info-name" id="aboutexperience"><br /></span>
@@ -341,7 +340,7 @@
                 <span class="about__info-title about-num">0</span>
                 <span class="about__info-name" id="aboutcompany"><br /></span>
               </div>
-            </div>
+            </div> -->
             <div class="about__buttons">
               <a
                 download=""
@@ -701,37 +700,7 @@
                   </ul>  
                     </article>
                  </button>
-                 <button data-layout-id="B" data-duration="1000" class="button item col">
-                       <div class="service1__wrapper">
-                        <i class="ph ph-image services__icon"></i>
-                          <h3 class="services__title" id="service2Role">
-                          </h3>
-                        </div>
-                        <article>
-                            <ul class="services__modal-services grid">
-                              <!-- =============== N 1 ============== -->
-                              <li class="services__modal-service">
-                                <i class="ph ph-checks services__modal-icon"></i>
-                                <p id="service2Task1"></p>
-                              </li>
-                              <!-- =============== N 2 ============== -->
-                              <li class="services__modal-service">
-                                <i class="ph ph-checks services__modal-icon"></i>
-                                <p id="service2Task2"></p>
-                              </li>
-                              <!-- =============== N 3 ============== -->
-                              <li class="services__modal-service">
-                                <i class="ph ph-checks services__modal-icon"></i>
-                                <p id="service2Task3"></p>
-                              </li>
-                              <!-- =============== N 4 ============== -->
-                              <li class="services__modal-service">
-                                <i class="ph ph-checks services__modal-icon"></i>
-                                <p id="service2Task4"></p>
-                              </li>
-                            </ul>  
-                        </article>
-                 </button>
+                
                  <button data-layout-id="C" data-duration="1000" class="button item col">
                        <div class="service1__wrapper">
                           <i class="ph ph-hard-drives services__icon"></i>            

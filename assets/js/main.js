@@ -135,7 +135,7 @@ const lngLabel = document.querySelector(".lang-txt");
 let profileInfos = {
   en: {
     description:
-      "Energetic frontend developer adept at writing well-designed code and responsive websites with a mobile-first approach.",
+      "Frontend Developer · React & Next.js. I build responsive, mobile-first websites and web apps with clean, maintainable code.",
     profileName: "I'm Rachid",
     profileRole: "Software web developer",
     contactBtn: "contact me",
@@ -143,7 +143,7 @@ let profileInfos = {
   },
   it: {
     description:
-      "Sviluppatore frontend energico abile nello scrivere codice ben progettato e siti Web reattivi con un approccio mobile-first.",
+      "Sviluppatore front-end · React e Next.js. Realizzo siti web e applicazioni web responsive e “mobile-first” con un codice pulito e di facile manutenzione.",
     profileName: "sono Rachid",
     profileRole: "Sviluppatore di software web",
     contactBtn: "contattami",
@@ -151,7 +151,7 @@ let profileInfos = {
   },
   de: {
     description:
-      "Energischer Frontend-Entwickler, der sich mit dem Schreiben von gut gestaltetem Code und reaktionsfähigen Websites mit Mobile-First-Ansatz auskennt.",
+      "Frontend-Entwickler · React & Next.js. Ich entwickle responsive, „Mobile-First“-Websites und Web-Apps mit übersichtlichem, wartungsfreundlichem Code.",
     profileName: "Ich bin Rachid",
     profileRole: "Software-Webentwickler",
     contactBtn: "Kontaktieren Sie mich",
@@ -191,30 +191,21 @@ let aboutSection = {
     aboutMe: "a litte about me",
     aboutDesc: "My introduction",
     aboutContent:
-      "Frontend developer with experience in building websites and web applications. I specialize in JavaScript, HTML5, CSS3, TailwindCSS, Reactjs, Nextjs and Typescript. My job is to write and style the frontend components and deliver quality work at all levels.",
-    aboutExperience: "years of experience",
-    aboutProject: "completed projects",
-    aboutCompany: "companies worked",
+      "I'm a frontend developer with 3+ years of experience building websites and web apps with React, Next.js, TypeScript and Tailwind CSS. I also work on the backend with Node.js and Express. I enjoy understanding how things work, and turning that into interfaces that are fast and easy to use.",
     aboutCv: "Download resume",
   },
   it: {
     aboutMe: "un po' di me",
     aboutDesc: "La mia introduzione",
     aboutContent:
-      "Sviluppatore frontend con esperienza nella realizzazione di siti e applicazioni web. Sono specializzato in JavaScript, HTML5, CSS3, TailwindCSS, Reactjs, Nextjs e Typescript. Il mio lavoro è scrivere e modellare i componenti del frontend e fornire un lavoro di qualità a tutti i livelli.",
-    aboutExperience: "anni di esperienza",
-    aboutProject: "completa i progetti",
-    aboutCompany: "le aziende lavoravano",
+      "Sono uno sviluppatore front-end con oltre 3 anni di esperienza nella realizzazione di siti web e applicazioni web con React, Next.js, TypeScript e Tailwind CSS. Mi occupo anche di back-end con Node.js ed Express. Mi piace capire come funzionano le cose e tradurre queste conoscenze in interfacce veloci e intuitive.",
     aboutCv: "Scarica curriculum",
   },
   de: {
     aboutMe: "ein wenig über mich",
     aboutDesc: "Meine Einleitung",
     aboutContent:
-      "Frontend-Entwickler mit Erfahrung in der Erstellung von Websites und Webanwendungen. Ich bin auf JavaScript, HTML5, CSS3, TailwindCSS, Reactjs, Nextjs und Typescript spezialisiert. Meine Aufgabe ist es, zu schreiben und zu stylen die Frontend-Komponenten und liefern Qualitätsarbeit auf allen Ebenen.",
-    aboutExperience: "jahre erfahrung",
-    aboutProject: "vollendet projekte",
-    aboutCompany: "firmen gearbeitet",
+      "Ich bin Frontend-Entwickler und verfüge über mehr als drei Jahre Erfahrung in der Entwicklung von Websites und Webanwendungen mit React, Next.js, TypeScript und Tailwind CSS. Außerdem arbeite ich im Backend mit Node.js und Express. Es macht mir Spaß, zu verstehen, wie Dinge funktionieren, und dieses Wissen in schnelle und benutzerfreundliche Oberflächen umzusetzen.",
     aboutCv: "Lebenslauf herunterladen",
   },
 };
@@ -341,11 +332,11 @@ let service = {
     service1Task3: "Implement the entire app using React hooks",
     service1Task4: "Consume API(s).",
     // service 2
-    service2Role: "ui/ux Designer",
-    service2Task1: "User interface development",
-    service2Task2: "Creating a responsive website with TailwindCSS",
-    service2Task3: "Creating usage plans and flowcharts",
-    service2Task4: "Animate your website with CSS and TailwindCSS",
+    // service2Role: "ui/ux Designer",
+    // service2Task1: "User interface development",
+    // service2Task2: "Creating a responsive website with TailwindCSS",
+    // service2Task3: "Creating usage plans and flowcharts",
+    // service2Task4: "Animate your website with CSS and TailwindCSS",
     // service 3
     service3Role: "backend developer",
     service3Task1: "build RESTful APIs and integrate MySQL databases.",
@@ -363,11 +354,11 @@ let service = {
     service1Task3: "Implementare l'intera applicazione utilizzando gli hook di React.",
     service1Task4: "Consumare API.",
     // service 2
-    service2Role: "designer UI/UX",
-    service2Task1: "Sviluppo di interfacce utente.",
-    service2Task2: "Creare siti web responsive con Tailwind CSS.",
-    service2Task3: "Creare piani di utilizzo e diagrammi di flusso.",
-    service2Task4: "Animare i siti web con CSS e Tailwind CSS.",
+    // service2Role: "designer UI/UX",
+    // service2Task1: "Sviluppo di interfacce utente.",
+    // service2Task2: "Creare siti web responsive con Tailwind CSS.",
+    // service2Task3: "Creare piani di utilizzo e diagrammi di flusso.",
+    // service2Task4: "Animare i siti web con CSS e Tailwind CSS.",
     // service 3
     service3Role: "sviluppatore backend",
     service3Task1: "Sviluppare API RESTful e integrare database MySQL.",
@@ -385,11 +376,11 @@ let service = {
     service1Task3: "Die gesamte Anwendung mithilfe von React Hooks implementieren.",
     service1Task4: "APIs konsumieren.",
     // service 2
-    service2Role: "UI/UX-Designer",
-    service2Task1: "Entwicklung von Benutzeroberflächen.",
-    service2Task2: "Responsive Websites mit Tailwind CSS erstellen.",
-    service2Task3: "Nutzungskonzepte und Flussdiagramme erstellen.",
-    service2Task4: "Websites mit CSS und Tailwind CSS animieren.",
+    // service2Role: "UI/UX-Designer",
+    // service2Task1: "Entwicklung von Benutzeroberflächen.",
+    // service2Task2: "Responsive Websites mit Tailwind CSS erstellen.",
+    // service2Task3: "Nutzungskonzepte und Flussdiagramme erstellen.",
+    // service2Task4: "Websites mit CSS und Tailwind CSS animieren.",
     // service 3
     service3Role: "Backend-Entwickler",
     service3Task1: "RESTful APIs entwickeln und MySQL-Datenbanken integrieren.",
@@ -423,7 +414,7 @@ let portfolio = {
     portfolioDesc2: "Un sito web dedicato all'abbigliamento, realizzato con Next.js e TypeScript, che si adatta a tutti i tipi di schermo.",
     portfolioDesc3: "Un gioco di dadi realizzato con ReactJS, Lo scopo di questo gioco è lanciare i dadi e passare tra le diverse facce dei dadi",
     portfolioDesc4: "Una pagina web realizzata in modo logico con Javascript, che permette agli utenti di calcolare un tragitto dal punto A al punto B e di ottenere poi le informazioni relative al tragitto, quali il prezzo, la distanza e la durata.",
-    portfolioDesc5: "Un'app dedicata all'antiquariato realizzata con NextJS, che funge da vetrina per venditori e commercianti che presentano i propri prodotti d'antiquariato (l'app non è ancora del tutto completa, ci stiamo ancora lavorando)",
+    portfolioDesc5: "Una piattaforma creata con Next.js dove venditori e commercianti espongono oggetti d'antiquariato. Attualmente in fase di sviluppo.",
     portfolioDesc6: "Anaia.ma è un’azienda specializzata in traslochi e trasferimenti con sede in Francia e filiali in Marocco, che si occupa di fornire servizi di trasloco residenziale e commerciale sicuri e di alta qualità, in particolare nella zona di Marrakech e in altre grandi città.",
     portfolioDesc7: "Gourmand è un sito web moderno dedicato a un ristorante, realizzato con Next.js, che offre numerose funzionalità, tra cui la traduzione in diverse lingue e un sistema di prenotazione sincronizzato con Google Calendar, oltre a molte altre funzionalità.",
     portfolioDesc8: "Key To Marrakech è un servizio di gestione immobiliare e concierge con sede a Marrakech, specializzato in affitti a breve termine (Airbnb...). L'intero sito web è realizzato con Next.js e offre numerose funzionalità, tra cui la possibilità di passare da una lingua all'altra con un semplice scorrimento, oltre a presentare i servizi offerti con un design pulito e moderno."
@@ -438,7 +429,7 @@ let portfolio = {
     portfolioDesc2: "Eine Website zum Thema Bekleidung, die mit Next.js und TypeScript erstellt wurde und sich an alle Bildschirmgrößen anpasst.",
     portfolioDesc3: "Ein Würfelspiel, das mit ReactJS entwickelt wurde, Der Punkt dieses Spiels ist es, die Würfel zu drehen und zwischen den verschiedenen Seiten der Würfel zu wechseln.",
     portfolioDesc4: "Eine logisch aufgebaute Webseite mit <span>JS</span>, auf der Nutzer eine Fahrt von Punkt A nach B berechnen und anschließend Informationen zur Fahrt wie Preis, Entfernung und Dauer abrufen können.",
-    portfolioDesc5: "Eine Antiquitäten-App, die mit <span>NextJS</span> erstellt wurde und wie ein Shop für Verkäufer und Händler funktioniert, die ihre Antiquitäten präsentieren (die App ist noch nicht ganz fertig, wir arbeiten noch daran)",
+    portfolioDesc5: "Ein mit Next.js erstellter Marktplatz, auf dem Verkäufer und Händler Antiquitäten anbieten. Derzeit in Entwicklung.",
     portfolioDesc6: "Anaia.ma è un’azienda specializzata in traslochi e trasferimenti con sede in Francia e filiali in Marocco, che si occupa di fornire servizi di trasloco residenziale e commerciale sicuri e di alta qualità, in particolare nella zona di Marrakech e in altre grandi città.",
     portfolioDesc7: "Gourmand ist eine moderne Restaurant-Website, die mit Next.js erstellt wurde und zahlreiche Funktionen bietet, darunter die Übersetzung in viele Sprachen sowie ein mit Google Kalender synchronisiertes Buchungssystem und viele weitere Funktionen.",
     portfolioDesc8: "Key To Marrakech“ ist ein in Marrakesch ansässiger Immobilienverwaltungs- und Concierge-Service, der sich auf Kurzzeitvermietungen (Airbnb...) spezialisiert hat. Die gesamte Website wurde mit Next.js erstellt und bietet zahlreiche Funktionen, darunter das Umschalten zwischen gängigen Sprachen sowie die Präsentation der angebotenen Dienstleistungen in einem übersichtlichen und modernen Design." 
@@ -517,9 +508,6 @@ let footer = {
     aboutme.textContent = aboutSection.it.aboutMe;
     aboutsub.textContent = aboutSection.it.aboutDesc;
     aboutcontent.textContent = aboutSection.it.aboutContent;
-    aboutexperience.textContent = aboutSection.it.aboutExperience;
-    aboutproject.textContent = aboutSection.it.aboutProject;
-    aboutcompany.textContent = aboutSection.it.aboutCompany;
     aboutcv.textContent = aboutSection.it.aboutCv;
     // skills section
     skill.textContent = skillSection.it.skills;
@@ -560,11 +548,11 @@ let footer = {
     service1Task3.textContent = service.it.service1Task3;
     service1Task4.textContent = service.it.service1Task4;
     // service 2
-    service2Role.textContent = service.it.service2Role;
-    service2Task1.textContent = service.it.service2Task1;
-    service2Task2.textContent = service.it.service2Task2;
-    service2Task3.textContent = service.it.service2Task3;
-    service2Task4.textContent = service.it.service2Task4;
+    // service2Role.textContent = service.it.service2Role;
+    // service2Task1.textContent = service.it.service2Task1;
+    // service2Task2.textContent = service.it.service2Task2;
+    // service2Task3.textContent = service.it.service2Task3;
+    // service2Task4.textContent = service.it.service2Task4;
      // service 3
     service3Role.textContent = service.it.service3Role;
     service3Task1.textContent = service.it.service3Task1;
@@ -614,9 +602,6 @@ let footer = {
     aboutme.textContent = aboutSection.de.aboutMe;
     aboutsub.textContent = aboutSection.de.aboutDesc;
     aboutcontent.textContent = aboutSection.de.aboutContent;
-    aboutexperience.textContent = aboutSection.de.aboutExperience;
-    aboutproject.textContent = aboutSection.de.aboutProject;
-    aboutcompany.textContent = aboutSection.de.aboutCompany;
     aboutcv.textContent = aboutSection.de.aboutCv;
     // skills section
     skill.textContent = skillSection.de.skills;
@@ -657,11 +642,11 @@ let footer = {
     service1Task3.textContent = service.de.service1Task3;
     service1Task4.textContent = service.de.service1Task4;
     // service 2
-    service2Role.textContent = service.de.service2Role;
-    service2Task1.textContent = service.de.service2Task1;
-    service2Task2.textContent = service.de.service2Task2;
-    service2Task3.textContent = service.de.service2Task3;
-    service2Task4.textContent = service.de.service2Task4;
+    // service2Role.textContent = service.de.service2Role;
+    // service2Task1.textContent = service.de.service2Task1;
+    // service2Task2.textContent = service.de.service2Task2;
+    // service2Task3.textContent = service.de.service2Task3;
+    // service2Task4.textContent = service.de.service2Task4;
     // service 3
     service3Role.textContent = service.de.service3Role;
     service3Task1.textContent = service.de.service3Task1;
@@ -710,9 +695,6 @@ let footer = {
     aboutme.textContent = aboutSection.en.aboutMe;
     aboutsub.textContent = aboutSection.en.aboutDesc;
     aboutcontent.textContent = aboutSection.en.aboutContent;
-    aboutexperience.textContent = aboutSection.en.aboutExperience;
-    aboutproject.textContent = aboutSection.en.aboutProject;
-    aboutcompany.textContent = aboutSection.en.aboutCompany;
     aboutcv.textContent = aboutSection.en.aboutCv;
     // skills section
     skill.textContent = skillSection.en.skills;
@@ -753,12 +735,6 @@ let footer = {
     service1Task3.textContent = service.en.service1Task3;
     service1Task4.textContent = service.en.service1Task4;
     // service 2
-    service2Role.textContent = service.en.service2Role;
-    service2Task1.textContent = service.en.service2Task1;
-    service2Task2.textContent = service.en.service2Task2;
-    service2Task3.textContent = service.en.service2Task3;
-    service2Task4.textContent = service.en.service2Task4;
-    // service 3
     service3Role.textContent = service.en.service3Role;
     service3Task1.textContent = service.en.service3Task1;
     service3Task2.textContent = service.en.service3Task2;
