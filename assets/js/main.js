@@ -332,12 +332,6 @@ let service = {
     service1Task3: "Implement the entire app using React hooks",
     service1Task4: "Consume API(s).",
     // service 2
-    // service2Role: "ui/ux Designer",
-    // service2Task1: "User interface development",
-    // service2Task2: "Creating a responsive website with TailwindCSS",
-    // service2Task3: "Creating usage plans and flowcharts",
-    // service2Task4: "Animate your website with CSS and TailwindCSS",
-    // service 3
     service3Role: "backend developer",
     service3Task1: "build RESTful APIs and integrate MySQL databases.",
     service3Task2: "handle authentication, and data management. test, troubleshoot",
@@ -354,12 +348,6 @@ let service = {
     service1Task3: "Implementare l'intera applicazione utilizzando gli hook di React.",
     service1Task4: "Consumare API.",
     // service 2
-    // service2Role: "designer UI/UX",
-    // service2Task1: "Sviluppo di interfacce utente.",
-    // service2Task2: "Creare siti web responsive con Tailwind CSS.",
-    // service2Task3: "Creare piani di utilizzo e diagrammi di flusso.",
-    // service2Task4: "Animare i siti web con CSS e Tailwind CSS.",
-    // service 3
     service3Role: "sviluppatore backend",
     service3Task1: "Sviluppare API RESTful e integrare database MySQL.",
     service3Task2: "Gestire l'autenticazione e i dati, eseguire test e risolvere problemi.",
@@ -376,12 +364,6 @@ let service = {
     service1Task3: "Die gesamte Anwendung mithilfe von React Hooks implementieren.",
     service1Task4: "APIs konsumieren.",
     // service 2
-    // service2Role: "UI/UX-Designer",
-    // service2Task1: "Entwicklung von Benutzeroberflächen.",
-    // service2Task2: "Responsive Websites mit Tailwind CSS erstellen.",
-    // service2Task3: "Nutzungskonzepte und Flussdiagramme erstellen.",
-    // service2Task4: "Websites mit CSS und Tailwind CSS animieren.",
-    // service 3
     service3Role: "Backend-Entwickler",
     service3Task1: "RESTful APIs entwickeln und MySQL-Datenbanken integrieren.",
     service3Task2: "Authentifizierung und Datenverwaltung übernehmen, Tests durchführen und Probleme beheben.",
@@ -440,35 +422,25 @@ let contact = {
   en: {
     contactme: "contact me",
     getintouch: "Get in touch",
-    callme: "call me",
-    email: "email",
-    location: "location",
-    message: "message",
-    project: "project",
-    theName: "name",
-    sendBtn: "Send Message",
+    contactDesc: "If you are looking for a freelancer then you are in the right place, or if you are looking for a full-time employee, otherwise, if you just want to say hi, I will definitely say Hi back to you.",
+    emailMe: "email me",
+    linkedinbtn: "connect on linkedin"
   },
   it: {
     contactme: "Contattami",
     getintouch: "Entrare in contatto",
-    callme: "Chiamami",
-    email: "email",
-    location: "luogo",
-    message: "messaggio",
-    project: "progetto",
-    theName: "nome",
-    sendBtn: "Invia messaggio",
+    contactDesc: "Se stai cercando un libero professionista, sei nel posto giusto; se invece stai cercando un dipendente a tempo pieno, oppure se vuoi semplicemente salutarmi, ti ricambierò sicuramente il saluto.",
+    emailMe: "scrivimi via e-mail",
+    linkedinbtn: "Connettiti su LinkedIn"
+    
   },
   de: {
     contactme: "Kontaktiere mich",
     getintouch: "Kommen Sie mit mir in Kontakt",
-    callme: "Rufen Sie mich an",
-    email: "E-Mail",
-    location: "Ort",
-    message: "nachricht",
-    project: "projekt",
-    theName: "name",
-    sendBtn: "nachricht senden",
+    contactDesc: "Wenn Sie auf der Suche nach einem Freiberufler sind, dann sind Sie hier genau richtig; oder wenn Sie einen Vollzeitmitarbeiter suchen; und auch wenn Sie einfach nur „Hallo“ sagen möchten, werde ich auf jeden Fall „Hallo“ zurück sagen.",
+    emailMe: "Schreib mir eine E-Mail",
+    linkedinbtn: "Auf LinkedIn verbinden"
+
   },
 };
 
@@ -489,9 +461,8 @@ let footer = {
 
 // Check if a hash value exists in the URL
   if (window.location.hash == "#it") {
-    // profile infos
-
     languageSwitcher.value = "it";
+    // profile infos
     profileDesc.textContent = profileInfos.it.description;
     profileInformation.textContent = profileInfos.it.profileName;
     role.textContent = profileInfos.it.profileRole;
@@ -548,12 +519,6 @@ let footer = {
     service1Task3.textContent = service.it.service1Task3;
     service1Task4.textContent = service.it.service1Task4;
     // service 2
-    // service2Role.textContent = service.it.service2Role;
-    // service2Task1.textContent = service.it.service2Task1;
-    // service2Task2.textContent = service.it.service2Task2;
-    // service2Task3.textContent = service.it.service2Task3;
-    // service2Task4.textContent = service.it.service2Task4;
-     // service 3
     service3Role.textContent = service.it.service3Role;
     service3Task1.textContent = service.it.service3Task1;
     service3Task2.textContent = service.it.service3Task2;
@@ -580,6 +545,9 @@ let footer = {
     // contact
     contactMe.textContent = contact.it.contactme;
     getInTouch.textContent = contact.it.getintouch;
+    contactDesc.textContent = contact.it.contactDesc;
+    emailMe.textContent = contact.it.emailMe;
+    linkedinBtn.textContent = contact.it.linkedinbtn;
     // footer
     footerRole.textContent = footer.it.role;
     footerReservedRights.textContent = footer.it.reservedRights;
@@ -642,12 +610,6 @@ let footer = {
     service1Task3.textContent = service.de.service1Task3;
     service1Task4.textContent = service.de.service1Task4;
     // service 2
-    // service2Role.textContent = service.de.service2Role;
-    // service2Task1.textContent = service.de.service2Task1;
-    // service2Task2.textContent = service.de.service2Task2;
-    // service2Task3.textContent = service.de.service2Task3;
-    // service2Task4.textContent = service.de.service2Task4;
-    // service 3
     service3Role.textContent = service.de.service3Role;
     service3Task1.textContent = service.de.service3Task1;
     service3Task2.textContent = service.de.service3Task2;
@@ -673,6 +635,9 @@ let footer = {
     // contact
     contactMe.textContent = contact.de.contactme;
     getInTouch.textContent = contact.de.getintouch;
+    contactDesc.textContent = contact.de.contactDesc;
+      emailMe.textContent = contact.de.emailMe;
+    linkedinBtn.textContent = contact.de.linkedinbtn;
     // footer
     footerRole.textContent = footer.de.role;
     footerReservedRights.textContent = footer.de.reservedRights;
@@ -761,6 +726,9 @@ let footer = {
     // contact
     contactMe.textContent = contact.en.contactme;
     getInTouch.textContent = contact.en.getintouch;
+    contactDesc.textContent = contact.en.contactDesc;
+      emailMe.textContent = contact.en.emailMe;
+    linkedinBtn.textContent = contact.en.linkedinbtn;
     // footer
     footerRole.textContent = footer.en.role;
     footerReservedRights.textContent = footer.en.reservedRights;
