@@ -372,46 +372,34 @@ let service = {
   },
 };
 
-let portfolio = {
+let projects = {
   en: {
-    title: "portfolio",
+    title: "projects",
     subtitle: "Latest work",
     portfolioDemo: "demo",
     portfolioCode: "Source code",
-    portfolioDesc1: "A customizable, responsive website for all devices, made with ReactJS, Firebase. It has different pages and switchable Animation movements.",
-    portfolioDesc2: "A clothing website made with NextJS and Typescript that interacts with all screen types.",
     portfolioDesc3: "A Dice Game made with ReactJS. the point of this game is to flip the dice and switch between different faces of the dice",
-    portfolioDesc4: "A Web Page made logically with Javascript, that allows users to calculate a ride from point A to B, then to get the ride info like the price, distance and duration.",
-    portfolioDesc5: "An Antique App made with Nextjs, that is like a store for Sellers and Dealers who are presenting their Antique Products (Th App is not fully complete, still working on it)",
     portfolioDesc6: "Anaia.ma is a professional moving and relocation service based in France with branches in Morocco, focused on providing secure and high-quality residential and commercial moves, especially around Marrakech and other major cities.",
     portfolioDesc7: "Gourmand is a modern Restaurant website made with Next js containing many features like translation to many languages and a booking system sychnonized with Google calendar and many more features.",
     portfolioDesc8: "Key To Marrakech is a property management and concierge service based in Marrakech, focused on short-term rentals (Airbnb...). The whole website is made with Next js with many features like swiping between popular languages as well as featuring the Services provided in a clean and modern design."
   },
   it: {
-    title: "portfolio",
+    title: "progetti",
     subtitle: "Ultimi lavori",
     portfolioDemo: "demo",
     portfolioCode: "Codice sorgente",
-    portfolioDesc1: "Un sito web personalizzabile e responsive per tutti i dispositivi, realizzato con ReactJS e Firebase. Presenta diverse pagine e animazioni intercambiabili.",
-    portfolioDesc2: "Un sito web dedicato all'abbigliamento, realizzato con Next.js e TypeScript, che si adatta a tutti i tipi di schermo.",
     portfolioDesc3: "Un gioco di dadi realizzato con ReactJS, Lo scopo di questo gioco è lanciare i dadi e passare tra le diverse facce dei dadi",
-    portfolioDesc4: "Una pagina web realizzata in modo logico con Javascript, che permette agli utenti di calcolare un tragitto dal punto A al punto B e di ottenere poi le informazioni relative al tragitto, quali il prezzo, la distanza e la durata.",
-    portfolioDesc5: "Una piattaforma creata con Next.js dove venditori e commercianti espongono oggetti d'antiquariato. Attualmente in fase di sviluppo.",
     portfolioDesc6: "Anaia.ma è un’azienda specializzata in traslochi e trasferimenti con sede in Francia e filiali in Marocco, che si occupa di fornire servizi di trasloco residenziale e commerciale sicuri e di alta qualità, in particolare nella zona di Marrakech e in altre grandi città.",
     portfolioDesc7: "Gourmand è un sito web moderno dedicato a un ristorante, realizzato con Next.js, che offre numerose funzionalità, tra cui la traduzione in diverse lingue e un sistema di prenotazione sincronizzato con Google Calendar, oltre a molte altre funzionalità.",
     portfolioDesc8: "Key To Marrakech è un servizio di gestione immobiliare e concierge con sede a Marrakech, specializzato in affitti a breve termine (Airbnb...). L'intero sito web è realizzato con Next.js e offre numerose funzionalità, tra cui la possibilità di passare da una lingua all'altra con un semplice scorrimento, oltre a presentare i servizi offerti con un design pulito e moderno."
 
   },
   de: {
-    title: "portfolio",
+    title: "Projekte",
     subtitle: "Neueste Arbeiten",
     portfolioDemo: "demo",
     portfolioCode: "quellecode",
-    portfolioDesc1: "Eine anpassbare, responsiv gestaltete Website für alle Geräte, erstellt mit ReactJS und Firebase. Sie verfügt über verschiedene Seiten und umschaltbare Animationen.",
-    portfolioDesc2: "Eine Website zum Thema Bekleidung, die mit Next.js und TypeScript erstellt wurde und sich an alle Bildschirmgrößen anpasst.",
     portfolioDesc3: "Ein Würfelspiel, das mit ReactJS entwickelt wurde, Der Punkt dieses Spiels ist es, die Würfel zu drehen und zwischen den verschiedenen Seiten der Würfel zu wechseln.",
-    portfolioDesc4: "Eine logisch aufgebaute Webseite mit <span>JS</span>, auf der Nutzer eine Fahrt von Punkt A nach B berechnen und anschließend Informationen zur Fahrt wie Preis, Entfernung und Dauer abrufen können.",
-    portfolioDesc5: "Ein mit Next.js erstellter Marktplatz, auf dem Verkäufer und Händler Antiquitäten anbieten. Derzeit in Entwicklung.",
     portfolioDesc6: "Anaia.ma è un’azienda specializzata in traslochi e trasferimenti con sede in Francia e filiali in Marocco, che si occupa di fornire servizi di trasloco residenziale e commerciale sicuri e di alta qualità, in particolare nella zona di Marrakech e in altre grandi città.",
     portfolioDesc7: "Gourmand ist eine moderne Restaurant-Website, die mit Next.js erstellt wurde und zahlreiche Funktionen bietet, darunter die Übersetzung in viele Sprachen sowie ein mit Google Kalender synchronisiertes Buchungssystem und viele weitere Funktionen.",
     portfolioDesc8: "Key To Marrakech“ ist ein in Marrakesch ansässiger Immobilienverwaltungs- und Concierge-Service, der sich auf Kurzzeitvermietungen (Airbnb...) spezialisiert hat. Die gesamte Website wurde mit Next.js erstellt und bietet zahlreiche Funktionen, darunter das Umschalten zwischen gängigen Sprachen sowie die Präsentation der angebotenen Dienstleistungen in einem übersichtlichen und modernen Design." 
@@ -525,22 +513,18 @@ let footer = {
     service3Task3.textContent = service.it.service3Task3;
     service3Task4.textContent = service.it.service3Task4;
     // portfolio
-    portfolioTitle.textContent = portfolio.it.title; 
-    secSubtitle.textContent = portfolio.it.subtitle;
+    portfolioTitle.textContent = projects.it.title; 
+    secSubtitle.textContent = projects.it.subtitle;
     document.querySelectorAll("#portfolioDemo").forEach((demo) => {
-      demo.textContent = portfolio.it.portfolioDemo;
+      demo.textContent = projects.it.portfolioDemo;
     })
     document.querySelectorAll("#portfolioCode").forEach((source) => {
-      source.textContent = portfolio.it.portfolioCode;
+      source.textContent = projects.it.portfolioCode;
     })
-    portfolioDesc1.textContent = portfolio.it.portfolioDesc1;
-    portfolioDesc2.textContent = portfolio.it.portfolioDesc2;
-    portfolioDesc3.textContent = portfolio.it.portfolioDesc3;
-    portfolioDesc4.textContent = portfolio.it.portfolioDesc4;
-    portfolioDesc5.textContent = portfolio.it.portfolioDesc5;
-    portfolioDesc6.textContent = portfolio.it.portfolioDesc6;
-    portfolioDesc7.textContent = portfolio.it.portfolioDesc7;
-    portfolioDesc8.textContent = portfolio.it.portfolioDesc8;
+    portfolioDesc3.textContent = projects.it.portfolioDesc3;
+    portfolioDesc6.textContent = projects.it.portfolioDesc6;
+    portfolioDesc7.textContent = projects.it.portfolioDesc7;
+    portfolioDesc8.textContent = projects.it.portfolioDesc8;
 
     // contact
     contactMe.textContent = contact.it.contactme;
@@ -616,22 +600,18 @@ let footer = {
     service3Task3.textContent = service.de.service3Task3;
     service3Task4.textContent = service.de.service3Task4;
     // portfolio
-    portfolioTitle.textContent = portfolio.de.title; 
-    secSubtitle.textContent = portfolio.de.subtitle;
+    portfolioTitle.textContent = projects.de.title; 
+    secSubtitle.textContent = projects.de.subtitle;
      document.querySelectorAll("#portfolioDemo").forEach((demo) => {
-      demo.textContent = portfolio.de.portfolioDemo;
+      demo.textContent = projects.de.portfolioDemo;
     })
     document.querySelectorAll("#portfolioCode").forEach((source) => {
-      source.textContent = portfolio.de.portfolioCode;
+      source.textContent = projects.de.portfolioCode;
     })
-    portfolioDesc1.textContent = portfolio.de.portfolioDesc1;
-    portfolioDesc2.textContent = portfolio.de.portfolioDesc2;
-    portfolioDesc3.textContent = portfolio.de.portfolioDesc3;
-    portfolioDesc4.textContent = portfolio.de.portfolioDesc4;
-    portfolioDesc5.textContent = portfolio.de.portfolioDesc5;
-    portfolioDesc6.textContent = portfolio.de.portfolioDesc6;
-    portfolioDesc7.textContent = portfolio.de.portfolioDesc7;
-    portfolioDesc8.textContent = portfolio.de.portfolioDesc8;
+    portfolioDesc3.textContent = projects.de.portfolioDesc3;
+    portfolioDesc6.textContent = projects.de.portfolioDesc6;
+    portfolioDesc7.textContent = projects.de.portfolioDesc7;
+    portfolioDesc8.textContent = projects.de.portfolioDesc8;
     // contact
     contactMe.textContent = contact.de.contactme;
     getInTouch.textContent = contact.de.getintouch;
@@ -706,22 +686,18 @@ let footer = {
     service3Task3.textContent = service.en.service3Task3;
     service3Task4.textContent = service.en.service3Task4;
     // portfolio
-    portfolioTitle.textContent = portfolio.en.title; 
-    secSubtitle.textContent = portfolio.en.subtitle;
+    portfolioTitle.textContent = projects.en.title; 
+    secSubtitle.textContent = projects.en.subtitle;
      document.querySelectorAll("#portfolioDemo").forEach((demo) => {
-      demo.textContent = portfolio.en.portfolioDemo;
+      demo.textContent = projects.en.portfolioDemo;
     })
     document.querySelectorAll("#portfolioCode").forEach((source) => {
-      source.textContent = portfolio.en.portfolioCode;
+      source.textContent = projects.en.portfolioCode;
     })
-    portfolioDesc1.textContent = portfolio.en.portfolioDesc1;
-    portfolioDesc2.textContent = portfolio.en.portfolioDesc2;
-    portfolioDesc3.textContent = portfolio.en.portfolioDesc3;
-    portfolioDesc4.textContent = portfolio.en.portfolioDesc4;
-    portfolioDesc5.textContent = portfolio.en.portfolioDesc5;
-    portfolioDesc6.textContent = portfolio.en.portfolioDesc6;
-    portfolioDesc7.textContent = portfolio.en.portfolioDesc7;
-    portfolioDesc8.textContent = portfolio.en.portfolioDesc8;
+    portfolioDesc3.textContent = projects.en.portfolioDesc3;
+    portfolioDesc6.textContent = projects.en.portfolioDesc6;
+    portfolioDesc7.textContent = projects.en.portfolioDesc7;
+    portfolioDesc8.textContent = projects.en.portfolioDesc8;
 
     // contact
     contactMe.textContent = contact.en.contactme;

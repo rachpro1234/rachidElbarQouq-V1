@@ -58,45 +58,45 @@
     <!--==================== HEADER ====================-->
     <header class="header" id="header">
       <nav class="nav container" id="nav">
-        <a href="/" alt="portfolio-logo" class="portfolio__logo"> 
+        <a href="/" class="portfolio__logo" aria-label="Rachid, home"> 
           <svg
-        id="svg-stage"
-        xmlns="http://www.w3.org/2000/svg"
-        viewBox="0 0 100 100"
-        fill="none"
-        stroke-width="4.2"
-        opacity="0"
-      >
-        <defs>
-          <linearGradient
-            id="grad-1"
-            x1="0"
-            y1="0"
-            x2="100"
-            y2="100"
-            gradientUnits="userSpaceOnUse"
+            id="svg-stage"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 100 100"
+            fill="none"
+            stroke-width="4.2"
+            opacity="0"
           >
-          <stop offset="0.2"  stop-color="var(--first-color)" />
-          <stop offset="0.8" stop-color="var(--first-color-alt)" />
-          </linearGradient>
-        </defs>
+              <defs>
+                <linearGradient
+                  id="grad-1"
+                  x1="0"
+                  y1="0"
+                  x2="100"
+                  y2="100"
+                  gradientUnits="userSpaceOnUse"
+                >
+                <stop offset="0.2"  stop-color="var(--first-color)" />
+                <stop offset="0.8" stop-color="var(--first-color-alt)" />
+                </linearGradient>
+              </defs>
 
-        <path
-          id="letter-r"
-          stroke="url(#grad-1)"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="
-            M 20 90
-            V 10
-            H 52
-            C 70 10, 80 20, 80 35
-            C 80 50, 70 60, 52 60
-            H 20
-            M 52 60
-            L 82 90
-          "
-        />
+              <path
+                id="letter-r"
+                stroke="url(#grad-1)"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="
+                  M 20 90
+                  V 10
+                  H 52
+                  C 70 10, 80 20, 80 35
+                  C 80 50, 70 60, 52 60
+                  H 20
+                  M 52 60
+                  L 82 90
+                "
+              />
           </svg>
         </a>
 
@@ -195,9 +195,9 @@
         <!-- btn -->
         <div class="nav__btns">
           <i class="ph ph-moon-stars change-theme" id="theme-button"></i>
-          <div class="nav__toggle" id="nav-toggle"  aria-expanded="false" aria-label="Open menu">
+          <button type="button" class="nav__toggle" id="nav-toggle"  aria-expanded="false" aria-label="Open menu">
             <i class="ph ph-squares-four"></i>
-          </div>
+          </button>
         </div>
       </nav>
     </header>
@@ -292,7 +292,7 @@
             <!-- home-data -->
             <div class="home__data">
               <h1 class="home__title" id="profileInformation"></h1>
-              <h3 class="home__subtitle" id="role"></h3>
+              <h2 class="home__subtitle" id="role"></h2>
               <p class="home__description" id="profileDesc"></p>
               <a href="#contact" class="main-button button--flex" id="contactButton">
                 <span id="contactButtonText"></span>
@@ -323,24 +323,11 @@
               src="./assets/img/background.jpg"
               alt=""
               class="about__img"
+              fetchpriority="high"
             />
           </div>
           <div class="about__data">
             <p class="about__description" id="aboutcontent"></p>
-            <!-- <div class="about__info">
-              <div>
-                <span class="about__info-title about-num">0</span>
-                <span class="about__info-name" id="aboutexperience"><br /></span>
-              </div>
-              <div>
-                <span class="about__info-title about-num">0</span>
-                <span class="about__info-name" id="aboutproject"><br /></span>
-              </div>
-              <div>
-                <span class="about__info-title about-num">0</span>
-                <span class="about__info-name" id="aboutcompany"><br /></span>
-              </div>
-            </div> -->
             <div class="about__buttons">
               <a
                 download=""
@@ -738,7 +725,7 @@
       </section>
  
 
-      <!--==================== PORTFOLIO ====================-->
+      <!--==================== PROJECTS ====================-->
       <section class="portfolio section fade" id="portfolio">
         <h2 class="section__title">
           <span id="portfolioTitle"></span>
@@ -748,92 +735,7 @@
         <div class="portfolio__container container swiper-container">
           <div class="swiper-wrapper">
 
-            <!-- ==================== PORTFOLIO 1 ==================== -->
-            <div class="portfolio__content grid swiper-slide">
-              <div class="portfolio__img__container">
-                <img
-                  src="./assets/img/urshop.png"
-                  alt=""
-                  class="portfolio__img"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="portfolio__data">
-                <h3 class="portfolio__title">Ur-Shop</h3>
-                <p class="portfolio__description" id="portfolioDesc1">
-                 
-                </p>
-                <div class="portfolio__btns">
-                  <a
-                    href="https://ur-shop-ten.vercel.app"
-                    class="main-button button--flex button--small portfolio__button"
-                    target="_blank"
-                    rel="noopener"
-                    >
-                    <span id="portfolioDemo"></span>
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194.818 194.818" style="width: 15px; height: 15px;">
-                      <path d="M185.818 2.161h-57.04c-4.971 0-9 4.029-9 9s4.029 9 9 9h35.312l-86.3 86.3a9 9 0 0 0 6.364 15.364 8.975 8.975 0 0 0 6.364-2.636l86.3-86.3v35.313c0 4.971 4.029 9 9 9s9-4.029 9-9v-57.04a9 9 0 0 0-9-9.001z"></path>
-                      <path d="M149 77.201a9 9 0 0 0-9 9v88.456H18v-122h93.778c4.971 0 9-4.029 9-9s-4.029-9-9-9H9a9 9 0 0 0-9 9v140a9 9 0 0 0 9 9h140a9 9 0 0 0 9-9V86.201a9 9 0 0 0-9-9z"></path>
-                      </svg>
-                  </a>
-  
-                  <a
-                    href="https://rachpro1234.github.io/Ur-Shop/"
-                    class="main-button button--flex button--small portfolio__button"
-                    target="_blank"
-                    rel="noopener"
-                    >
-                    <span id="portfolioCode"></span>
-                    <i class="ph ph-github-logo"></i>                 
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- ==================== PORTFOLIO 2 ==================== -->
-            <div class="portfolio__content grid swiper-slide">
-              <div class="portfolio__img__container">
-                <img
-                  src="./assets/img/Rachop.png"
-                  alt=""
-                  class="portfolio__img"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="portfolio__data">
-                <h3 class="portfolio__title">Rachop</h3>
-                <p class="portfolio__description" id="portfolioDesc2">
-                </p>
-                <div class="portfolio__btns">
-                  <a
-                    href="https://rachop.vercel.app/"
-                    class="main-button button--flex button--small portfolio__button"
-                    target="_blank"
-                    rel="noopener"
-                    > 
-                    <span id="portfolioDemo"></span>
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194.818 194.818" style="width: 15px; height: 15px;">
-                        <path d="M185.818 2.161h-57.04c-4.971 0-9 4.029-9 9s4.029 9 9 9h35.312l-86.3 86.3a9 9 0 0 0 6.364 15.364 8.975 8.975 0 0 0 6.364-2.636l86.3-86.3v35.313c0 4.971 4.029 9 9 9s9-4.029 9-9v-57.04a9 9 0 0 0-9-9.001z"></path>
-                        <path d="M149 77.201a9 9 0 0 0-9 9v88.456H18v-122h93.778c4.971 0 9-4.029 9-9s-4.029-9-9-9H9a9 9 0 0 0-9 9v140a9 9 0 0 0 9 9h140a9 9 0 0 0 9-9V86.201a9 9 0 0 0-9-9z"></path>
-                    </svg>
-                  </a>
-
-                  <a
-                    href="https://github.com/rachpro1234/Rachop"
-                    class="main-button button--flex button--small portfolio__button"
-                    target="_blank"
-                    rel="noopener"
-                    >
-                    <span id="portfolioCode"></span>
-                    <i class="ph ph-github-logo"></i> 
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- ==================== PORTFOLIO 3 ==================== -->
+            <!-- ==================== pro 1 ==================== -->
             <div class="portfolio__content grid swiper-slide">
               <div class="portfolio__img__container">
                 <img
@@ -875,71 +777,7 @@
               </div>
             </div>
 
-            <!-- ==================== PORTFOLIO 4 ==================== -->
-            <div class="portfolio__content grid swiper-slide">
-              <div class="portfolio__img__container">
-                <img
-                  src="./assets/img/vtc-driver.png"
-                  alt=""
-                  class="portfolio__img"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="portfolio__data">
-                <h3 class="portfolio__title">VTC-driver</h3>
-                <p class="portfolio__description" id="portfolioDesc4">
-                </p>
-                <div class="portfolio__btns">
-                  <a
-                    href="https://samparis.fr/"
-                    class="main-button button--flex button--small portfolio__button"
-                    target="_blank"
-                    rel="noopener"
-                    >
-                    <span id="portfolioDemo"></span>
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194.818 194.818" style="width: 15px; height: 15px;">
-                        <path d="M185.818 2.161h-57.04c-4.971 0-9 4.029-9 9s4.029 9 9 9h35.312l-86.3 86.3a9 9 0 0 0 6.364 15.364 8.975 8.975 0 0 0 6.364-2.636l86.3-86.3v35.313c0 4.971 4.029 9 9 9s9-4.029 9-9v-57.04a9 9 0 0 0-9-9.001z"></path>
-                        <path d="M149 77.201a9 9 0 0 0-9 9v88.456H18v-122h93.778c4.971 0 9-4.029 9-9s-4.029-9-9-9H9a9 9 0 0 0-9 9v140a9 9 0 0 0 9 9h140a9 9 0 0 0 9-9V86.201a9 9 0 0 0-9-9z"></path>
-                        </svg>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- ==================== PORTFOLIO 6 ==================== -->
-            <div class="portfolio__content grid swiper-slide">
-              <div class="portfolio__img__container">
-                <img
-                  src="./assets/img/antikly.png"
-                  alt=""
-                  class="portfolio__img"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="portfolio__data">
-                <h3 class="portfolio__title">Antikly</h3>
-                <p class="portfolio__description"  id="portfolioDesc5">
-                </p>
-                <div class="portfolio__btns">
-                  <a
-                    href="https://antikly.nowotch.work"
-                    class="main-button button--flex button--small portfolio__button"
-                    target="_blank"
-                    rel="noopener"
-                    >
-                    <span id="portfolioDemo"></span>
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194.818 194.818" style="width: 15px; height: 15px;">
-                        <path d="M185.818 2.161h-57.04c-4.971 0-9 4.029-9 9s4.029 9 9 9h35.312l-86.3 86.3a9 9 0 0 0 6.364 15.364 8.975 8.975 0 0 0 6.364-2.636l86.3-86.3v35.313c0 4.971 4.029 9 9 9s9-4.029 9-9v-57.04a9 9 0 0 0-9-9.001z"></path>
-                        <path d="M149 77.201a9 9 0 0 0-9 9v88.456H18v-122h93.778c4.971 0 9-4.029 9-9s-4.029-9-9-9H9a9 9 0 0 0-9 9v140a9 9 0 0 0 9 9h140a9 9 0 0 0 9-9V86.201a9 9 0 0 0-9-9z"></path>
-                        </svg>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- ==================== PORTFOLIO 7 ==================== -->
+            <!-- ==================== pro 2 ==================== -->
             <div class="portfolio__content grid swiper-slide">
               <div class="portfolio__img__container">
                 <img
@@ -970,7 +808,7 @@
               </div>
             </div>
 
-             <!-- ==================== PORTFOLIO 8 ==================== -->
+            <!-- ==================== pro 3 ==================== -->
             <div class="portfolio__content grid swiper-slide">
               <div class="portfolio__img__container">
                 <img
@@ -1002,7 +840,7 @@
               </div>
             </div>
 
-              <!-- ==================== PORTFOLIO 9 ==================== -->
+            <!-- ==================== pro 4 ==================== -->
             <div class="portfolio__content grid swiper-slide">
               <div class="portfolio__img__container">
                 <img

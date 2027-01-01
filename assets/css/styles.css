@@ -1265,7 +1265,7 @@ border-radius: 0.25rem;
 
 .contact-info-txt p {
     line-height: 25px;
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     max-width: 500px;
     margin: 1rem auto;
     text-align: center;
@@ -1279,8 +1279,9 @@ border-radius: 0.25rem;
     cursor: pointer;
 }
 
-.contact-cta span {
-  font-size: x-large;
+.contact-cta span, .contact-cta i {
+  font-size: 16px;
+  text-transform: capitalize;
 }
 /*==================== FOOTER ====================*/
 
