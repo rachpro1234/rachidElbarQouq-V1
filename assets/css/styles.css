@@ -118,6 +118,10 @@ body.dark-theme {
 
 }
 
+body.dark-theme .home__description {
+  color: #b8b5c6;
+}
+
 
 /* ================== COLOR PICKER ========================= */
 .dropdown-colors {

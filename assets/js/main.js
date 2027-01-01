@@ -1205,12 +1205,12 @@ function setup() {
 
   animation && animation.revert();
   // home content
-  splitChars = SplitText.create("#role", {type:"chars"});
-  splitWords = SplitText.create("#profileInformation", {type:"words"});
-  splitLines = SplitText.create("#profileDesc", {type:"lines"});
+  splitChars = SplitText.create("#role", {type:"chars", aria: "none"});
+  splitWords = SplitText.create("#profileInformation", {type:"words", aria: "none"});
+  splitLines = SplitText.create("#profileDesc", {type:"lines", aria: "none"});
   // about content
-  splitChars = SplitText.create("#aboutsub", { type: "chars" });
-  splitWords = SplitText.create("#aboutcontent", { type: "words" });
+  splitChars = SplitText.create("#aboutsub", { type: "chars", aria: "none" });
+  splitWords = SplitText.create("#aboutcontent", { type: "words", aria: "none" });
 }
 setup();
 playAnimation();
